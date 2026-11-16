@@ -1,0 +1,26 @@
+{
+  "name": "clone-tabnews-ia-v1",
+  "version": "1.0.0",
+  "description": "Implementação com agentes de IA",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crhisdotaraujo/clone-tabnews-ia-v1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/crhisdotaraujo/clone-tabnews-ia-v1/issues"
+  },
+  "homepage": "https://github.com/crhisdotaraujo/clone-tabnews-ia-v1#readme",
+  "dependencies": {
+    "next": "16.2.12",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
