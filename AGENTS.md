@@ -7,6 +7,9 @@ npm install     # instala as dependências
 npm run dev     # servidor de desenvolvimento (porta 3000)
 npm run build   # build de produção
 npm run start   # serve o build de produção
+npm run lint    # verifica o código com o ESLint
+npm run format  # formata os arquivos com o Prettier
+npm run format:check  # verifica a formatação sem alterar os arquivos
 ```
 
 ## Convenções

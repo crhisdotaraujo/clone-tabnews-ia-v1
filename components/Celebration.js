@@ -6,8 +6,8 @@ export default function Celebration() {
   const [finished, setFinished] = useState(false);
 
   useEffect(() => {
+    // Com movimento reduzido, windowSize continua null e nada é renderizado.
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setFinished(true);
       return;
     }
 
