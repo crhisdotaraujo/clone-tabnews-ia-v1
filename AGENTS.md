@@ -10,6 +10,7 @@ npm run start   # serve o build de produção
 npm run lint    # verifica o código com o ESLint
 npm run format  # formata os arquivos com o Prettier
 npm run format:check  # verifica a formatação sem alterar os arquivos
+npm test        # faz o build e roda os testes com o Vitest
 ```
 
 ## Convenções
